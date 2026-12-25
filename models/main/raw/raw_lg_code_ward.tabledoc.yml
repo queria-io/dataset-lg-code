@@ -3,12 +3,22 @@ description: 総務省 全国地方公共団体コードのうち、政令指定
 hidden: true
 columns:
   - name: lg_code
-    description: 団体コード（6桁、チェックディジット込み）
+    description:
+      ja: 団体コード（6桁、チェックディジット込み）
+      en: Local government code (6 digits, including check digit)
   - name: prefecture
-    description: 都道府県名（漢字）
+    description:
+      ja: 都道府県名（漢字）
+      en: Prefecture name (kanji)
   - name: city
-    description: 市区名（漢字）。区は「札幌市中央区」のように市の名前から書く
+    description:
+      ja: 市区名（漢字）。区は「札幌市中央区」のように市の名前から書く
+      en: City or ward name (kanji). Wards are written starting with the city name, as in "札幌市中央区"
   - name: prefecture_kana
-    description: 都道府県名（半角カナ）
+    description:
+      ja: 都道府県名（半角カナ）
+      en: Prefecture name (half-width kana)
   - name: city_kana
-    description: 市区名（半角カナ）
+    description:
+      ja: 市区名（半角カナ）
+      en: City or ward name (half-width kana)
