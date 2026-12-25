@@ -13,29 +13,61 @@ sources:
   - code
 columns:
   - name: lg_code
-    title: 団体コード
-    description: 全国地方公共団体コード（JIS X0401, X0402 の6桁、チェックディジット付き）
+    title:
+      ja: 団体コード
+      en: Local government code
+    description:
+      ja: 全国地方公共団体コード（JIS X0401, X0402 の6桁、チェックディジット付き）
+      en: Local government code (6 digits under JIS X0401 and X0402, with check digit)
     entity: city
   - name: pref_code
-    title: 都道府県コード
-    description: 団体コードの先頭2桁
+    title:
+      ja: 都道府県コード
+      en: Prefecture code
+    description:
+      ja: 団体コードの先頭2桁
+      en: First 2 digits of the local government code
     entity: prefecture
   - name: lg_code_5
-    title: 団体コード（5桁）
-    description: 団体コードのチェックディジットを除いた先頭5桁
+    title:
+      ja: 団体コード（5桁）
+      en: Local government code (5 digits)
+    description:
+      ja: 団体コードのチェックディジットを除いた先頭5桁
+      en: First 5 digits of the local government code, excluding the check digit
     entity: city
   - name: prefecture
-    title: 都道府県名
-    description: 漢字表記
+    title:
+      ja: 都道府県名
+      en: Prefecture name
+    description:
+      ja: 漢字表記
+      en: Kanji notation
   - name: city
-    title: 市区町村名
-    description: 漢字表記。都道府県の行は NULL。政令指定都市の区は「札幌市中央区」の形
+    title:
+      ja: 市区町村名
+      en: Municipality name
+    description:
+      ja: 漢字表記。都道府県の行は NULL。政令指定都市の区は「札幌市中央区」の形
+      en: Kanji notation. NULL for prefecture rows. Wards of ordinance-designated cities take the form "札幌市中央区"
   - name: prefecture_kana
-    title: 都道府県名カナ
-    description: 半角カナ表記
+    title:
+      ja: 都道府県名カナ
+      en: Prefecture name kana
+    description:
+      ja: 半角カナ表記
+      en: Half-width kana notation
   - name: city_kana
-    title: 市区町村名カナ
-    description: 半角カナ表記。都道府県レコードでは NULL
+    title:
+      ja: 市区町村名カナ
+      en: Municipality name kana
+    description:
+      ja: 半角カナ表記。都道府県レコードでは NULL
+      en: Half-width kana notation. NULL for prefecture records
   - name: code_type
-    title: コード種別
-    description: prefecture=都道府県、municipality=市区町村（特別区を含む）、ward=政令指定都市の区
+    title:
+      ja: コード種別
+      en: Code type
+    description:
+      ja: prefecture=都道府県、municipality=市区町村（特別区を含む）、ward=政令指定都市の区
+      en: prefecture=prefecture, municipality=municipality (including special wards), ward=ward of an ordinance-designated city
