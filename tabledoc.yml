@@ -1,6 +1,8 @@
 $schema: https://tabledoc.queria.io/schemas/dataset/v1.json
 name: lg_code
-title: 全国地方公共団体コード
+title:
+  ja: 全国地方公共団体コード
+  en: Local government codes of Japan
 description: |-
   総務省が定める全国地方公共団体コード（6 桁）と、都道府県・市区町村・政令指定都市の区の名称（漢字・カナ）の対応です。
 
@@ -34,4 +36,6 @@ spatial_coverage:
 update_frequency: monthly
 schemas:
   - name: main
-    title: メイン
+    title:
+      ja: メイン
+      en: Main
