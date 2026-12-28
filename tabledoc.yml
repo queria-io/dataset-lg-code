@@ -9,10 +9,16 @@ description: |-
   出典：総務省「全国地方公共団体コード」を加工して作成。
 image: cover.png
 topics:
-  - 地方公共団体コード
-  - 市区町村
-  - 総務省
-  - マスタ
+  ja:
+    - 地方公共団体コード
+    - 市区町村
+    - 総務省
+    - マスタ
+  en:
+    - local government codes
+    - municipalities
+    - Ministry of Internal Affairs and Communications
+    - reference data
 synonyms:
   - 市区町村コード
   - 団体コード
