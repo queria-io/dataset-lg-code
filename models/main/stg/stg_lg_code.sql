@@ -1,5 +1,3 @@
-{{ config(materialized='view') }}
-
 with code as (
     select *, case when city is null then 'prefecture' else 'municipality' end as code_type
     from {{ ref('raw_lg_code') }}
