@@ -42,3 +42,8 @@ ORDER BY municipalities DESC;
 ## ライセンス
 
 このリポジトリのコードのライセンスは [MIT](LICENSE.md) です。データには適用されません。データの利用条件は、出典の説明を確認してください。
+
+## 配布ファイルの更新
+
+`scripts/build.sh` は `scripts/inputs.json` に指定した Excel を取得し、2つのシートを同じファイルから読みます。
+総務省が基準日を更新したら、宣言の URL と `dbt_project.yml` の `lg_code_ward_sheet` を一緒に確認してください。
