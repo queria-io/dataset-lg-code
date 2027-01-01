@@ -23,3 +23,6 @@ dist/
 
 # 共通のスクリプト (git clone https://github.com/queria-io/dataset-shared.git shared)
 shared/
+
+# 全国地方公共団体コードの入力ファイル
+/data/local_government_code.xlsx
