@@ -1,0 +1,22 @@
+$schema: https://fdl.queria.io/schemas/table/v1.json
+table: main.cities5
+title:
+  ja: 市区町村・政令指定都市の区の表示名（5桁コード）
+  en: Municipalities and designated city wards (5-digit codes)
+description: 市区町村・政令指定都市の区の5桁コードに対応する名称です。同名の市区町村には都道府県名を付け、同じ都道府県内にも同名がある場合は5桁コードを添えます。
+sources: [code]
+primary_key: [id]
+queria:register:
+  column: id
+  label: title
+columns:
+- name: id
+  title:
+    ja: 市区町村・政令指定都市の区コード（5桁）
+    en: 5-digit code
+  description: 先頭のゼロを含む5桁の文字列です。
+- name: title
+  title:
+    ja: 表示名
+    en: Display name
+  description: 同名の市区町村には都道府県名を付け、同じ都道府県内にも同名がある場合は5桁コードを添えます。
