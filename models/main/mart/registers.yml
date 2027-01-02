@@ -1,0 +1,39 @@
+version: 2
+
+models:
+  - name: prefectures
+    access: public
+    config:
+      contract:
+        enforced: true
+    columns:
+      - name: id
+        data_type: VARCHAR
+        data_tests: [unique, not_null]
+      - name: title
+        data_type: VARCHAR
+        data_tests: [unique, not_null]
+  - name: cities5
+    access: public
+    config:
+      contract:
+        enforced: true
+    columns:
+      - name: id
+        data_type: VARCHAR
+        data_tests: [unique, not_null]
+      - name: title
+        data_type: VARCHAR
+        data_tests: [unique, not_null]
+  - name: cities6
+    access: public
+    config:
+      contract:
+        enforced: true
+    columns:
+      - name: id
+        data_type: VARCHAR
+        data_tests: [unique, not_null]
+      - name: title
+        data_type: VARCHAR
+        data_tests: [unique, not_null]

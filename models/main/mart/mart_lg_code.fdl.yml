@@ -14,6 +14,11 @@ topics:
 - マスタ
 sources:
 - code
+foreign_keys:
+- fields: [pref_code]
+  reference:
+    resource: main.prefectures
+    fields: [id]
 columns:
 - name: lg_code
   title:

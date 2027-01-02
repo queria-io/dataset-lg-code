@@ -1,0 +1,22 @@
+$schema: https://fdl.queria.io/schemas/table/v1.json
+table: main.prefectures
+title:
+  ja: 都道府県の表示名（2桁コード）
+  en: Prefectures (2-digit codes)
+description: 都道府県の2桁コードに対応する名称です。都道府県名を表示します。
+sources: [code]
+primary_key: [id]
+queria:register:
+  column: id
+  label: title
+columns:
+- name: id
+  title:
+    ja: 都道府県コード（2桁）
+    en: 2-digit code
+  description: 先頭のゼロを含む2桁の文字列です。
+- name: title
+  title:
+    ja: 表示名
+    en: Display name
+  description: 都道府県名を表示します。
